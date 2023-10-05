@@ -4,7 +4,7 @@
 | ---------- |
 | [Observations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Constructor-injection#observations) |
 | [Output](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Constructor-injection#output) |
-| [Code](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Constructor-injection#code) |
+| [Code](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Field-injection#code) |
 
 </div>
 
