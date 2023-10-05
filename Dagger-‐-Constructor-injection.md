@@ -96,6 +96,9 @@ interface CarComponent {
     fun getCar() : Car
 }
 ```
+
+## Activity
+
 **MyActivity.kt**
 
 ```kotlin
