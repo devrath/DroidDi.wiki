@@ -1,8 +1,21 @@
 ## `Observations`
-* You can clearly see there are three implementations. 
+* You can clearly see there are three implementations(`Wheels`, `Engine`, and `Car`).
+* The `Engine` and the `Wheels` are passed in the constructor of the `Car` class.
+* All the three implementations are annotated with `@Inject` annotation. This notifies the dagger that these classes are available for the dagger to build objects.
+* Thus, The `Wheels` and the `Engine` are injected in the constructor of the `Car` class.
+* The `CarComponent` class is an interface annotated with `@Component`.  
+* The component class returns the `Car` object that gets created by dagger.
+* Now a class is generated called `DaggerCarComponent` which will implement the `CarComponent` interface and return a `Car` object. During the `car` object creation time if any further dependencies are there that need to be created, dagger takes care of it. 
+
+```
+// Create function invokes a builder pattern & GetCar function gets the object 
+val car: Car = DaggerCarComponent.create().getCar()
+// With the help of the reference, one could access all methods of car object
+car.start()
+```
 
 
-
+-------
 ## `Code`
 
 ### `implementations`
