@@ -6,12 +6,19 @@
 * The `CarComponent` class is an interface annotated with `@Component`.  
 * The component class returns the `Car` object that gets created by dagger.
 * Now a class is generated called `DaggerCarComponent` which will implement the `CarComponent` interface and return a `Car` object. During the `car` object creation time if any further dependencies are there that need to be created, dagger takes care of it. 
-
 ```
 // Create function invokes a builder pattern & GetCar function gets the object 
 val car: Car = DaggerCarComponent.create().getCar()
 // With the help of the reference, one could access all methods of car object
 car.start()
+```
+
+## `Output`
+```java
+2023-10-05 21:18:51.888 19722-19722 Pokemon                 com.istudio.di                       D  Wheels constructor is invoked !
+2023-10-05 21:18:51.889 19722-19722 Pokemon                 com.istudio.di                       D  Engine constructor is invoked !
+2023-10-05 21:18:51.889 19722-19722 Pokemon                 com.istudio.di                       D  Car constructor is invoked !
+2023-10-05 21:18:51.889 19722-19722 Pokemon                 com.istudio.di                       D  Car is Driving
 ```
 
 
