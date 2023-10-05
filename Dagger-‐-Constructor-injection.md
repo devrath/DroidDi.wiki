@@ -15,10 +15,10 @@ car.start()
 
 ## `Output`
 ```java
-2023-10-05 21:18:51.888 19722-19722 Pokemon                 com.istudio.di                       D  Wheels constructor is invoked !
-2023-10-05 21:18:51.889 19722-19722 Pokemon                 com.istudio.di                       D  Engine constructor is invoked !
-2023-10-05 21:18:51.889 19722-19722 Pokemon                 com.istudio.di                       D  Car constructor is invoked !
-2023-10-05 21:18:51.889 19722-19722 Pokemon                 com.istudio.di                       D  Car is Driving
+Wheels constructor is invoked !
+Engine constructor is invoked !
+Car constructor is invoked !
+Car is Driving
 ```
 
 
