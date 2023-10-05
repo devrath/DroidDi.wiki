@@ -2,9 +2,9 @@
 
 | `Contents` |
 | ---------- |
-| [Observations]() |
-| [Output]() |
-| [Code]() |
+| [Observations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Constructor-injection#observations) |
+| [Output](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Constructor-injection#output) |
+| [Code](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Constructor-injection#code) |
 
 </div>
 
@@ -35,6 +35,16 @@ Car is Driving
 
 -------
 ## `Code`
+
+<div align="center">
+
+| `Contents` |
+| ---------- |
+| [Implementations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Constructor-injection#implementations) |
+| [Components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Constructor-injection#components) |
+
+</div>
+
 
 ### `implementations`
 
@@ -86,9 +96,6 @@ interface CarComponent {
     fun getCar() : Car
 }
 ```
-
-
-### `implementations`
 **MyActivity.kt**
 
 ```kotlin
@@ -115,7 +122,3 @@ class MyActivity : AppCompatActivity() {
     
 }
 ```
-
-
-
-
