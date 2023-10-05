@@ -42,6 +42,7 @@ Car is Driving
 | ---------- |
 | [Implementations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Constructor-injection#implementations) |
 | [Components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Constructor-injection#components) |
+| [Activity](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Constructor-injection#activity) |
 
 </div>
 
