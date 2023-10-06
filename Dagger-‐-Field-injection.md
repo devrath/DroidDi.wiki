@@ -11,6 +11,9 @@
 
 ## `Observations`
 * You can clearly see there are three implementations(`Wheels`, `Engine`, and `Car`).
+* We always use `constructor injection` wherever possible but sometimes in scenarios, we cannot access/modify the constructor and we need to use the `field-injection`.
+* field-injection in android is usually used in `framework` classes like `activities`,`fragments` etc., where we cannot edit the constructor of a class. 
+* The way we build the Dagger component is different here since we need access to context of the class we are injecting.
 
 ```
 // Dagger generates the component from it we can build the component 
