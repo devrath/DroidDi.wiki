@@ -9,6 +9,9 @@
 </div>
 
 ## `Observations`
+* Another way of injecting values dynamically is using the component factory.
+* If we use a component factory we explicitly need to specify how the component is being constructed.
+* If any dynamic values are passed, It has to be passed here.
 
 ## `Output`
 ```
