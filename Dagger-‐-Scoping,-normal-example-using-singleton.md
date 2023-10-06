@@ -36,7 +36,7 @@ connInterface1 reference---> 8298091
 | `Contents` |
 | ---------- |
 | [implementations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping,-normal-example-using-singleton#implementations) |
-| [Scopes]() |
+| [Scopes](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping,-normal-example-using-singleton#scopes) |
 | [Modules](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping,-normal-example-using-singleton#modules) |
 | [Components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping,-normal-example-using-singleton#components) |
 | [Activity](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping,-normal-example-using-singleton#activity) |
