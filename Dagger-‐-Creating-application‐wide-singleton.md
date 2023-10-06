@@ -20,11 +20,11 @@
 
 | `Contents` |
 | ---------- |
-| [implementations]() |
-| [Scopes]() |
-| [Modules]() |
-| [Components]() |
-| [Activity]() |
+| [implementations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Creating-application%E2%80%90wide-singleton#implementations) |
+| [Scopes](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Creating-application%E2%80%90wide-singleton#scopes) |
+| [Modules](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Creating-application%E2%80%90wide-singleton#modules) |
+| [Components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Creating-application%E2%80%90wide-singleton#components) |
+| [Activity](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Creating-application%E2%80%90wide-singleton#activity) |
 
 </div>
 
