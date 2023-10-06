@@ -35,11 +35,97 @@ buildWatch method in watch class is invoked with capacity 20
 </div>
 
 ## `implementations`
+**WatchBattery.kt**
+```kotlin
+class WatchBattery @Inject constructor(
+    private var batteryCapacity: Int
+){
+
+    init {
+        printLog("WatchBattery constructor is invoked !")
+    }
+
+    fun startBatteryConfig(){
+        printLog("WatchBattery started with configuration -> $batteryCapacity")
+    }
+
+    fun getCapacity(): Int {
+        return batteryCapacity
+    }
+
+}
+```
+**Watch.kt**
+```kotlin
+class Watch @Inject constructor(
+    private val watchBattery : WatchBattery
+){
+
+    init {
+        printLog("Watch class constructor is invoked !")
+    }
+
+    fun buildWatch() {
+        val capacity = watchBattery.getCapacity()
+        printLog(
+            "buildWatch method in watch class is invoked " +
+            "with capacity $capacity"
+        )
+    }
+}
+```
 
 ## `Modules`
+**WatchModule.kt**
+```kotlin
+@Module
+@DisableInstallInCheck
+class WatchModule(private var batteryCapacity: Int) {
+
+    @Provides
+    fun provideBattery() : WatchBattery {
+        return WatchBattery(batteryCapacity)
+    }
+
+    @Provides
+    fun provideWatch(watchBattery: WatchBattery) : Watch {
+        return Watch(watchBattery)
+    }
+
+}
+```
 
 ## `Components`
+**WatchComponent.kt**
+```kotlin
+@Component(modules = [WatchModule::class])
+interface WatchComponent {
+    fun getWatch(): Watch
+}
+```
 
 ## `Activity`
+**MyActivity.kt**
+```kotlin
+class DaggerConceptsActivity : AppCompatActivity() {
 
+    private lateinit var binding: ActivityDaggerConceptsBinding
 
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        binding = ActivityDaggerConceptsBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        setOnClickListener()
+    }
+
+    private fun setOnClickListener() {
+        binding.apply {
+            // Injecting values at runtime - Using module
+            injectValAtRuntimeId.setOnClickListener {
+                val comp = DaggerWatchComponent.builder().watchModule(WatchModule(20)).build()
+                comp.getWatch().buildWatch()
+            }
+        }
+    }
+}
+```
