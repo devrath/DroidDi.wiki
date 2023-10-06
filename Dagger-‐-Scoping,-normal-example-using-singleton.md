@@ -117,8 +117,9 @@ interface ConnectionComponent {
 ```
 
 ### `Activity`
+**MyActivity.kt**
 ```kotlin
-class IntroScopeDemoActivity : AppCompatActivity() {
+class MyActivity : AppCompatActivity() {
 
     @Inject lateinit var connInterface1 : Connection
     @Inject lateinit var connInterface2 : Connection
