@@ -2,9 +2,9 @@
 
 | `Contents` |
 | ---------- |
-| [Observations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Constructor-injection#observations) |
-| [Output](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Constructor-injection#output) |
-| [Code](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Field-injection#code) |
+| [Observations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Interface-injection#observations) |
+| [Output](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Interface-injection#output) |
+| [Code](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Interface-injection#code) |
 
 </div>
 
@@ -15,10 +15,11 @@
 
 ## `Output`
 ```java
-Battery constructor is invoked !
-Screen constructor is invoked !
-Mobile constructor is invoked !
-Mobile is running !
+ComputerBattery constructor is invoked !
+LcdScreen constructor is invoked !
+Laptop constructor is invoked !
+LcdScreen build screen is invoked !
+Laptop is running -> uses <-> kotlin.Unit
 ```
 
 ## `Code`
