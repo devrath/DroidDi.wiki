@@ -31,6 +31,17 @@ Mobile is running !
 
 ## `Code`
 
+<div align="center">
+
+| `Contents` |
+| ---------- |
+| [implementations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Field-injection#implementations) |
+| [Components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Field-injection#components) |
+| [Activity](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Field-injection#activities) |
+
+</div>
+
+
 ### `implementations`
 
 **Battery.kt**
