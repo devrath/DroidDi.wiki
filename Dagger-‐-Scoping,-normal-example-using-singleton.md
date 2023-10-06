@@ -20,10 +20,10 @@
 
 | `Contents` |
 | ---------- |
-| [implementations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Injecting-third-party-classes#implementations) |
-| [Modules](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Injecting-third-party-classes#modules) |
-| [Components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Injecting-third-party-classes#components) |
-| [Activity](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Injecting-third-party-classes#activity) |
+| [implementations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping,-normal-example-using-singleton#implementations) |
+| [Modules](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping,-normal-example-using-singleton#modules) |
+| [Components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping,-normal-example-using-singleton#components) |
+| [Activity](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping,-normal-example-using-singleton#activity) |
 
 </div>
 
