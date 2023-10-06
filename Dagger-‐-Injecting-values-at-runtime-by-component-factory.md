@@ -11,5 +11,105 @@
 ## `Observations`
 
 ## `Output`
+```
+Sending is successfully via Message Service with tag Pikachu
+```
 
 ## `Code`
+
+<div align="center">
+
+| `Contents` |
+| ---------- |
+| [implementations]() |
+| [Modules]() |
+| [Components]() |
+| [Activity]() |
+
+</div>
+
+
+## `implementations`
+**NotificationService.kt**
+```kotlin
+interface NotificationService {
+    fun sendTo(to:String,from:String,subject:String,body:String)
+}
+```
+**EmailService.kt**
+```kotlin
+class EmailService : NotificationService {
+    override fun sendTo( to: String, from: String, subject: String, body: String ) {
+        PrintUtils.printLog("Sending is successfully via Email Service")
+    }
+}
+```
+**MessageService.kt**
+```kotlin
+class MessageService @Inject constructor( private val messageTag:String) : NotificationService {
+    override fun sendTo( to: String, from: String, subject: String, body: String ) {
+        PrintUtils.printLog("Sending is successfully via Message Service with tag $messageTag")
+    }
+}
+```
+
+## `Modules`
+**MessageServiceModule.kt**
+```kotlin
+@Module
+@DisableInstallInCheck
+class MessageServiceModule {
+
+    @Provides
+    fun provideMessageService(messageTag: String) : NotificationService {
+        return MessageService(messageTag)
+    }
+
+}
+```
+
+## `Components`
+**MessageServiceComponent.kt**
+```kotlin
+@Component(modules = [MessageServiceModule::class])
+interface MessageServiceComponent {
+
+    fun getMainService() : MainService
+
+    @Component.Factory
+    interface Factory{
+        fun create(
+            @BindsInstance messageTag:String
+        ) : MessageServiceComponent
+    }
+
+}
+```
+
+## `Activity`
+**MyActivity.kt**
+class MyActivity : AppCompatActivity() {
+
+    private lateinit var binding: ActivityDaggerConceptsBinding
+
+    @Inject
+    lateinit var mobile : Mobile
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        binding = ActivityDaggerConceptsBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        setOnClickListener()
+    }
+
+    private fun setOnClickListener() {
+        binding.apply {
+            // Injecting values at runtime - Using Component
+            injectValAtRuntimeComponentFactoryId.setOnClickListener {
+                val comp = DaggerMessageServiceComponent
+                    .factory().create("Pikachu").getMainService()
+                comp.initiateAction()
+            }
+        }
+    }
+}
