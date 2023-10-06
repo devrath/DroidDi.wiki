@@ -30,10 +30,10 @@ Laptop is running -> uses <-> kotlin.Unit
 
 | `Contents` |
 | ---------- |
-| [implementations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Field-injection#implementations) |
-| [Modules](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Field-injection#components) |
-| [Components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Field-injection#components) |
-| [Activity](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Field-injection#activities) |
+| [implementations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Interface-injection#implementations) |
+| [Modules](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Interface-injection#modules) |
+| [Components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Interface-injection#components) |
+| [Activity](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Interface-injection#activity) |
 
 </div>
 
