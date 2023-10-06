@@ -87,6 +87,7 @@ interface MobileComponent {
 ```
 ### `Activities`
 **MyActivity.kt**
+```kotlin
 class MyActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityDaggerConceptsBinding
@@ -112,3 +113,4 @@ class MyActivity : AppCompatActivity() {
         }
     }
 }
+```
