@@ -24,14 +24,39 @@ OS type is Android
 
 | `Contents` |
 | ---------- |
-| [implementations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Named-annotation-and-qualifiers#implementations) |
+| [Implementations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Named-annotation-and-qualifiers#implementations) |
+| [Qualifiers]() |
 | [Modules](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Named-annotation-and-qualifiers#modules) |
 | [Components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Named-annotation-and-qualifiers#components) |
 | [Activity](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Named-annotation-and-qualifiers#activity) |
 
 </div>
 
-### `implementations`
+### `Implementations`
+**OS.kt**
+```kotlin
+interface OS {
+    fun getOsType()
+}
+```
+**AndroidOs.kt**
+```kotlin
+class AndroidOs @Inject constructor() : OS {
+    override fun getOsType() {
+        printLog("OS type is Android")
+    }
+}
+```
+**AppleOs.kt**
+```kotlin
+class AppleOs @Inject constructor() : OS {
+    override fun getOsType() {
+        PrintUtils.printLog("OS type is IOS")
+    }
+}
+```
+### `Qualifiers`
+
 
 ### `Modules`
 
