@@ -25,7 +25,7 @@ OS type is Android
 | `Contents` |
 | ---------- |
 | [Implementations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Named-annotation-and-qualifiers#implementations) |
-| [Qualifiers]() |
+| [Qualifiers](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Named-annotation-and-qualifiers#qualifiers) |
 | [Modules](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Named-annotation-and-qualifiers#modules) |
 | [Components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Named-annotation-and-qualifiers#components) |
 | [Activity](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Named-annotation-and-qualifiers#activity) |
@@ -55,11 +55,91 @@ class AppleOs @Inject constructor() : OS {
     }
 }
 ```
-### `Qualifiers`
+**MobileOs.kt**
+```kotlin
+class MobileOs @Inject constructor(
+    @AndroidOsQualifier private val osType : OS
+) {
+    fun displayOSType(){
+        osType.getOsType()
+    }
+}
+```
 
+### `Qualifiers`
+**AndroidOsQualifier.kt**
+```kotlin
+@Qualifier
+@MustBeDocumented
+@Retention(AnnotationRetention.RUNTIME)
+annotation class AndroidOsQualifier
+```
+**IosOsQualifier.kt**
+```kotlin
+@Qualifier
+@MustBeDocumented
+@Retention(AnnotationRetention.RUNTIME)
+annotation class IosOsQualifier
+```
 
 ### `Modules`
+**AndroidOsModule.kt**
+```kotlin
+@Module
+@DisableInstallInCheck
+class AndroidOsModule {
+    @AndroidOsQualifier
+    @Provides
+    fun providesAndroidOs() : OS {
+        return AndroidOs()
+    }
+}
+```
+**IosOsModule.kt**
+```kotlin
+@Module
+@DisableInstallInCheck
+class IosOsModule {
+    @IosOsQualifier
+    @Provides
+    fun providesAndroidOs() : OS {
+        return AppleOs()
+    }
+}
+```
 
 ### `Components`
+**OsComponent.kt**
+```kotlin
+@Component(modules = [AndroidOsModule::class,IosOsModule::class])
+interface OsComponent {
+    fun getMobileOs() : MobileOs
+}
+```
 
 ### `Activity`
+**MyActivity.kt**
+```kotlin
+class MyActivity : AppCompatActivity() {
+
+    private lateinit var binding: ActivityDaggerConceptsBinding
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        binding = ActivityDaggerConceptsBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        setOnClickListener()
+    }
+
+    private fun setOnClickListener() {
+        binding.apply {
+            // Using Qualifiers
+            usingQualifiersId.setOnClickListener {
+                val comp = DaggerOsComponent.create().getMobileOs()
+                comp.displayOSType()
+            }
+
+        }
+    }
+}
+```
