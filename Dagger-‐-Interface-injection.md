@@ -14,6 +14,8 @@
 * We know that `interface` does not have a constructor, Now the way we handle it is that we define an implementation of an interface and add `@Inject` to the implementation for the constructor.
 * If we are injecting the interface in another constructor, We don't need to do anything else but say if the interface has multiple implementations then Dagger will throw an error so we might need to distinguish between the implementations that we are injecting using a `@Qualifiers`.
 * If we are doing a `field injection`, then we need to return the `interface` as the function in the `component`, and in the parameter of that function, we need to have the implementation class.
+* In the output below you can observe that only one implementation of the interface is invoked since.
+* This gets decided by the `module` specified in the `component` class.
 
 ## `Output`
 ```java
