@@ -9,6 +9,12 @@
 </div>
 
 ## `Observations`
+* `Scoping` is a concept that helps to limit the instance lifecycle to a certain timeline.
+* After the timeline is complete the instance is not active and if needed it has to be re-instantiated.
+* The `@component` can be considered as a container and all the annotated with the container will be singleton to this container.
+* In this example you can see that we have created an `annotation` which is basically a `singleton` and we added it into the `@module` and `@Component` areas. 
+* This ensures that until the component reference is destroyed, No matter how many times we use the instance of a class, it returns the same memory reference.
+* But when we retate the screen, The activity is destroyed and recreated so the component is recreated in example below so observe there is a new memory address.
 
 
 ## `Output`
