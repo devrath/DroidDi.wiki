@@ -29,13 +29,62 @@
 </div>
 
 ## `implementations`
+**SamsungRemote.kt**
+```kotlin
+class SamsungRemote {
 
+    init { printLog("Samsung mobile constructor is invoked !") }
 
+    fun runMobile() { printLog("Running samsung mobile !") }
+
+}
+```
 ## `Modules`
-
+**SamsungRemoteModule.kt**
+```kotlin
+@Module
+@DisableInstallInCheck
+class SamsungRemoteModule {
+    @Provides
+    fun provideSamsungRemote(): SamsungRemote {
+        return SamsungRemote()
+    }
+}
+```
 
 ## `Components`
+**RemoteComponent.kt**
+```kotlin
+@Component(modules = [SamsungRemoteModule::class])
+interface RemoteComponent {
 
+    fun getMobile() : SamsungRemote
+
+}
+```
 
 ## `Activity`
+**MyActivity.kt**
+```kotlin
+class MyActivity : AppCompatActivity() {
 
+    private lateinit var binding: ActivityDaggerConceptsBinding
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        binding = ActivityDaggerConceptsBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        setOnClickListener()
+    }
+
+    private fun setOnClickListener() {
+        binding.apply {
+            // Injecting third party classes
+            injectingThirdPartyId.setOnClickListener {
+                val samsungMobileComponent = DaggerRemoteComponent.create().getMobile()
+                samsungMobileComponent.runMobile()
+            }
+        }
+    }
+}
+```
