@@ -27,6 +27,7 @@ mobile.runMobile()
 ```
 @Inject lateinit var mobile : Mobile
 ```
+* In the output you can observe that, Dagger tries to construct the `Mobile` class and finds the `Battery` and `Screen`, So it first constructs the `Battery` and `Screen` and then the `Mobile`.
 
 
 ## `Output`
