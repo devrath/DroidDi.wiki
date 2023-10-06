@@ -20,9 +20,14 @@
 val mobileComponent = DaggerMobileComponent.builder().build()
 // Here we pass the context of the activity since we need the context for field injection for dagger
 mobileComponent.inject(this@DaggerConceptsActivity)
-// Access the methods of the class from the field injected variable
+// Access the methods of the class from the field-injected variable
 mobile.runMobile()
 ```
+* We inject using the inject annotation as below
+```
+@Inject lateinit var mobile : Mobile
+```
+
 
 ## `Output`
 ```java
