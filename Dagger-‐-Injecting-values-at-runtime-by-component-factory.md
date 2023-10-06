@@ -21,10 +21,10 @@ Sending is successfully via Message Service with tag Pikachu
 
 | `Contents` |
 | ---------- |
-| [implementations]() |
-| [Modules]() |
-| [Components]() |
-| [Activity]() |
+| [implementations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Injecting-values-at-runtime-by-component-factory#implementations) |
+| [Modules](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Injecting-values-at-runtime-by-component-factory#modules) |
+| [Components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Injecting-values-at-runtime-by-component-factory#components) |
+| [Activity](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Injecting-values-at-runtime-by-component-factory#activity) |
 
 </div>
 
@@ -91,9 +91,6 @@ interface MessageServiceComponent {
 class MyActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityDaggerConceptsBinding
-
-    @Inject
-    lateinit var mobile : Mobile
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
