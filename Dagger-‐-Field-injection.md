@@ -30,3 +30,74 @@ Mobile is running !
 ```
 
 ## `Code`
+
+### `implementations`
+
+**Battery.kt**
+```kotlin
+class Battery @Inject constructor() {
+
+    init {
+        printLog("Battery constructor is invoked !")
+    }
+
+}
+```
+**Screen.kt**
+```kotlin
+class Screen @Inject constructor(){
+
+    init {
+        printLog("Screen constructor is invoked !")
+    }
+
+}
+```
+**Mobile.kt**
+```kotlin
+class Mobile @Inject constructor( var battery: Battery, var screen: Screen){
+
+    init { printLog("Mobile constructor is invoked !") }
+
+    fun runMobile() { printLog("Mobile is running !") }
+
+}
+```
+
+### `Components`
+**MobileComponent.kt**
+```kotlin
+@Component
+interface MobileComponent {
+
+    fun inject(activity: MyActivity)
+
+}
+```
+### `Activities`
+**MyActivity.kt**
+class MyActivity : AppCompatActivity() {
+
+    private lateinit var binding: ActivityDaggerConceptsBinding
+
+    @Inject
+    lateinit var mobile : Mobile
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        binding = ActivityDaggerConceptsBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        setOnClickListener()
+    }
+
+    private fun setOnClickListener() {
+        binding.apply {
+            // Field Injection
+            fieldInjectionId.setOnClickListener {
+                val mobileComponent = MyActivity.builder().build()
+                mobileComponent.inject(this@MyActivity)
+                mobile.runMobile()
+            }
+        }
+    }
+}
