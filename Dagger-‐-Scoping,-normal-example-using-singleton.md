@@ -12,6 +12,15 @@
 
 
 ### `Output`
+```
+// ----> When the Screen is first loaded
+connInterface1 reference---> 226246109
+connInterface1 reference---> 226246109
+// ----> App Screen is rotated and 
+connInterface1 reference---> 8298091
+connInterface1 reference---> 8298091
+```
+
 
 
 ### `Code`
@@ -60,15 +69,64 @@ class NetworkLibrary @Inject constructor( val connection: Connection) {
     }
 }
 ```
-
-
-
-
+### `Scopes`
+**ApplicationScope.kt**
+```kotlin
+@Scope
+@MustBeDocumented
+@Retention(AnnotationRetention.RUNTIME)
+annotation class ApplicationScope
+```
 
 ### `Modules`
-
+**HttpConnectionModule.kt**
+```kotlin
+@Module
+@DisableInstallInCheck
+class HttpConnectionModule {
+    @Provides
+    fun provideHttpConnection() : Connection { return HttpConnection() }
+}
+```
+**HttpConnectionModule.kt**
+```kotlin
+@Module
+@DisableInstallInCheck
+class HttpsConnectionModule {
+    @ApplicationScope
+    @Provides
+    fun provideHttpsConnection() : Connection { return HttpsConnection() }
+}
+```
 
 ### `Components`
-
+**ConnectionComponent.kt**
+```kotlin
+@ApplicationScope
+@Component(modules = [HttpsConnectionModule::class])
+interface ConnectionComponent {
+    fun inject(activity: IntroScopeDemoActivity)
+    fun provideHttpsConnection() : HttpsConnection
+}
+```
 
 ### `Activity`
+```kotlin
+class IntroScopeDemoActivity : AppCompatActivity() {
+
+    @Inject lateinit var connInterface1 : Connection
+    @Inject lateinit var connInterface2 : Connection
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_intro_scope_demo)
+
+        val comp = DaggerConnectionComponent.builder().build()
+        comp.inject(this@IntroScopeDemoActivity)
+
+        PrintUtils.printLog("connInterface1 reference---> "+connInterface1.hashCode().toString())
+        PrintUtils.printLog("connInterface1 reference---> "+connInterface2.hashCode().toString())
+
+    }
+}
+```
