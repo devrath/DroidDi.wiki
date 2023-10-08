@@ -41,6 +41,7 @@ Injected
 Custom retrofit initiate method is invoked!
 serializer INSTANCE -> 185633330
 networkCore INSTANCE -> 80888707
+analyticsService INSTANCE- > 37121092
 Analytics service has tracked your action:-> RETROFIT
 retrofit INSTANCE- > 141220096
 Retrofit called
