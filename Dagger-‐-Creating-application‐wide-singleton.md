@@ -34,6 +34,7 @@
 | [Scopes](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Creating-application%E2%80%90wide-singleton#scopes) |
 | [Modules](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Creating-application%E2%80%90wide-singleton#modules) |
 | [Components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Creating-application%E2%80%90wide-singleton#components) |
+| [Application](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Creating-application%E2%80%90wide-singleton#application) |
 | [Activity](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Creating-application%E2%80%90wide-singleton#activity) |
 
 </div>
