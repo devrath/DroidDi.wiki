@@ -13,6 +13,7 @@
 * Also notice the `@Inject` annotation on the constructor of the implementations that helps `hilt` to create objects.
 * Implementations are instantiated as soon as the Activity is loaded.
 * The Injected class address is changed, you can notice that's because when the activity is destroyed and recreated, All the instances of the implementations are re-initiated again.
+* If you repeatedly access the same reference without the rotation of activity, the address of instance remains same.
 
 
 ## `Output`
