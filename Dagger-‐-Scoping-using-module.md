@@ -9,6 +9,11 @@
 </div>
 
 ## `Observations`
+* In the code below you can see an `ActivityComponent` which has a dependency of `ApplicationComponent`.
+* Here, We can get instances of `ApplicationComponent` in the `ActivityComponent`.
+* Now in the usage say for example it is an `activity` where we are constructing the `component`, we can just construct the `ActivityComponent` and access the instances of all the `ApplicationComponent` but we need to mention the function in `ApplicationComponent` that exposes that instance.
+* Explicitly exposing the `instance` type is also a drawback because say we have a lot of instances in the parent component as a dependency,
+Then we might have to explicitly expose them in the child component. This can be solved by `sub-components`.
 
 ## `Output`
 ```
