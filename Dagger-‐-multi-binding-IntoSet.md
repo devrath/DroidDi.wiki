@@ -9,6 +9,12 @@
 </div>
 
 ## `Observations`
+* There are 2 implementations of `television` interface namely `Samsung` and `Lg`.
+* Both have `@Inject` annotation constructor annotated so we can use `@Binds` instead of `@Provides` annotation and `Interface` instead of `normal class` as a module.
+* Along with `@Binds` in the module, We need to add `@IntoSet` indicating the dagger that this will be wrapped as a instance in set for the dagger to use it.
+* We use `fun provideTelivision() : Set<@JvmSuppressWildcards Telivision>` in your `Component` that you use to inject the dependency. This is because the set returns `Telivision` and we need to add `@JvmSuppressWildcards` in kotlin else it would give a error.
+* So in `component` we will have `inject` and `provides` functions.
+* Then with the instance in the activity which is of `Set`, We can loop it and compare with a each instance of a class and perform some funcitonality.
 
 ## `Output`
 ```
@@ -53,12 +59,6 @@ class Lg @Inject constructor() : Telivision {
         return "Lg ^-^ Output"
     }
 }
-```
-**TelivisionBox.kt**
-```kotlin
-class TelivisionBox @Inject constructor(
-    val telivision : Telivision
-) { }
 ```
 
 ### `Modules`
