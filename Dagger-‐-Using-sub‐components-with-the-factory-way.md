@@ -9,6 +9,11 @@
 </div>
 
 ## `Observations`
+* Let's take the example below mentioned here where we mention the `userComponent` at the `application` level. It has the scope of the entire application
+* In the `UserComponent` we mention the access to the subcomponent using the `Class.Factory` way and keep the reference.
+* In the `child-component` we mention the component as `@Subcomponent` indicating it as the child component.
+* In the activity we can access the parent component and using the factory reference kept, we shall access the child component.
+* Also the factory way of implementing the child sub-component is better than the builder way since we do not need to mention the method in the factory as we do in the builder.
 
 ## `Output`
 ```
