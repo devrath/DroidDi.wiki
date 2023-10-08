@@ -22,7 +22,6 @@
 | [Implementations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-multi-binding-IntoSet#implementations) |
 | [Modules](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-multi-binding-IntoSet#modules) |
 | [Components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-multi-binding-IntoSet#components) |
-| [Application](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-multi-binding-IntoSet#application) |
 | [Activity](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-multi-binding-IntoSet#activity) |
 
 </div>
@@ -30,12 +29,62 @@
 ### `Scopes`
 
 ### `Implementations`
+**Telivision.kt**
+```kotlin
+interface Telivision {
+    fun name() : String
+}
+```
+**Samsung.kt**
+```kotlin
+class Samsung @Inject constructor() : Telivision {
+    override fun name(): String {
+        return "Samsung ^-^ Output"
+    }
+}
+```
+**Lg.kt**
+```kotlin
+class Lg @Inject constructor() : Telivision {
+    override fun name(): String {
+        return "Lg ^-^ Output"
+    }
+}
+```
+**TelivisionBox.kt**
+```kotlin
+class TelivisionBox @Inject constructor(
+    val telivision : Telivision
+) { }
+```
 
 ### `Modules`
+**TelivisionModule.kt**
+```kotlin
+@Module
+@DisableInstallInCheck
+interface TelivisionModule {
+
+    @Binds
+    @IntoSet
+    fun providesSamsungTv(implementation : Samsung) : Telivision
+
+    @Binds
+    @IntoSet
+    fun providesLgTv(implementation : Lg) : Telivision
+
+}
+```
 
 ### `Components`
-
-### `Application`
+**TelivisionComponent.kt**
+```kotlin
+@Component(modules = [TelivisionModule::class])
+interface TelivisionComponent {
+    fun inject(activity : MyActivity)
+    fun provideTelivision() : Set<@JvmSuppressWildcards Telivision>
+}
+```
 
 ### `Activity`
 **MyActivity.kt**
