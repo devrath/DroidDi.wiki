@@ -2,9 +2,9 @@
 
 | `Contents` |
 | ---------- |
-| [How Consumer gets object references in Dagger]() |
-| [How Consumer gets object references in Dagger]() |
-| [Relationship between components]() |
+| [How Consumer gets object references in Dagger](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Some-theory-about-component-and-scope-relationship#how-consumer-gets-object-references-in-dagger) |
+| [How Consumer gets object references in Dagger](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Some-theory-about-component-and-scope-relationship#how-consumer-gets-object-references-in-dagger-1) |
+| [Relationship between components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Some-theory-about-component-and-scope-relationship#relationship-between-components) |
 
 </div>
 
