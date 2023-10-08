@@ -150,6 +150,12 @@ class MyActivity : AppCompatActivity() {
                 val imageService1 = component.provideImageProcessingService()
 
                 PrintUtils.printLog("Injected")
+                
+                PrintUtils.printLog("analyticsService reference ->" + analyticsService.hashCode().toString())
+                PrintUtils.printLog("analyticsService1 reference ->" + analyticsService1.hashCode().toString())
+                PrintUtils.printLog("imageService reference ->" + imageService.hashCode().toString())
+                PrintUtils.printLog("imageService1 reference ->" + imageService1.hashCode().toString())
+
             }
         }
     }
