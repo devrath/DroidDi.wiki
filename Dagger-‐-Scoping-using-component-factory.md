@@ -2,9 +2,9 @@
 
 | `Contents` |
 | ---------- |
-| [Observations]() |
-| [Output]() |
-| [Code]() |
+| [Observations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping-using-component-factory#observations) |
+| [Output](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping-using-component-factory#output) |
+| [Code](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping-using-component-factory#code) |
 
 </div>
 
@@ -26,6 +26,8 @@
 | [Activity]() |
 
 </div>
+
+### `Scopes`
 
 ### `Implementations`
 
