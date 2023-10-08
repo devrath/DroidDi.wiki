@@ -18,23 +18,23 @@ Then we might have to explicitly expose them in the child component. This can be
 ## `Output`
 ```
 // -------- Application loaded for the first time and we initiated component building
+analyticsService reference ->206413843
+analyticsService1 reference ->206413843
+imageService reference ->169207152
+imageService1 reference ->169207152
 Injected
-analyticsService reference ->223348912
-analyticsService1 reference ->223348912
-imageService reference ->98140969
-imageService1 reference ->98140969
 // -------- Application is already loaded and we initiate component building a second time
+analyticsService reference ->206413843
+analyticsService1 reference ->206413843
+imageService reference ->169207152
+imageService1 reference ->169207152
 Injected
-analyticsService reference ->223348912
-analyticsService1 reference ->223348912
-imageService reference ->19202012
-imageService1 reference ->19202012
 // -------- Application is already loaded but we now rotate the screen and initiate component building a third time
+analyticsService reference ->206413843
+analyticsService1 reference ->206413843
+imageService reference ->150255858
+imageService1 reference ->150255858
 Injected
-analyticsService reference ->223348912
-analyticsService1 reference ->223348912
-imageService reference ->127919356
-imageService1 reference ->127919356
 ```
 
 ## `Code`
@@ -151,39 +151,44 @@ class DiApplication : Application() {
 class MyActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityCustomScopeBinding
-    
+
+    private lateinit var component : ActivityComponent
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         binding = ActivityCustomScopeBinding.inflate(layoutInflater)
         setContentView(binding.root)
         setOnClickListeners();
+
+        component =  DaggerActivityComponent.builder()
+            .applicationComponent((application as DiApplication).provideApplicationComponent())
+            .imageProcessingServiceModule(ImageProcessingServiceModule())
+            .build()
+
+        testReferences();
     }
 
     private fun setOnClickListeners() {
 
         binding.apply {
             initiateUsingModuleId.setOnClickListener {
-
-                val component =  DaggerActivityComponent.builder()
-                    .applicationComponent((application as DiApplication).provideApplicationComponent())
-                    .imageProcessingServiceModule(ImageProcessingServiceModule())
-                    .build()
-
-                val analyticsService = component.provideAnalytics()
-                val analyticsService1 = component.provideAnalytics()
-                val imageService = component.provideImageProcessingService()
-                val imageService1 = component.provideImageProcessingService()
-
-                PrintUtils.printLog("Injected")
-                
-                PrintUtils.printLog("analyticsService reference ->" + analyticsService.hashCode().toString())
-                PrintUtils.printLog("analyticsService1 reference ->" + analyticsService1.hashCode().toString())
-                PrintUtils.printLog("imageService reference ->" + imageService.hashCode().toString())
-                PrintUtils.printLog("imageService1 reference ->" + imageService1.hashCode().toString())
-
+                testReferences()
             }
         }
     }
+
+    private fun testReferences() {
+        val analyticsService = component.provideAnalytics()
+        val analyticsService1 = component.provideAnalytics()
+        val imageService = component.provideImageProcessingService()
+        val imageService1 = component.provideImageProcessingService()
+        PrintUtils.printLog("analyticsService reference ->" + analyticsService.hashCode().toString())
+        PrintUtils.printLog("analyticsService1 reference ->" + analyticsService1.hashCode().toString())
+        PrintUtils.printLog("imageService reference ->" + imageService.hashCode().toString())
+        PrintUtils.printLog("imageService1 reference ->" + imageService1.hashCode().toString())
+        PrintUtils.printLog("Injected")
+    }
+
 }
 ```
 
