@@ -11,6 +11,11 @@
 ## `Observations`
 
 ## `Output`
+```
+[com.istudio.di.modules.dagger.demos.multibindings.intoset.implementation.Samsung@9ce6cb2, com.istudio.di.modules.dagger.demos.multibindings.intoset.implementation.Lg@5aeb403]
+Samsung ^-^ Output
+Lg ^-^ Output
+```
 
 ## `Code`
 
