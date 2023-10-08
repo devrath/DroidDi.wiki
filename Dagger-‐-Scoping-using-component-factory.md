@@ -11,6 +11,38 @@
 ## `Observations`
 
 ## `Output`
+```
+// ------> When the activity is loaded for the first time and we create the component
+CustomGson class invoked
+CustomOkHttp class invoked
+Injected
+Custom retrofit initiate method is invoked!
+serializer INSTANCE -> 223348912
+networkCore INSTANCE -> 98140969
+analyticsService INSTANCE- > 239699630
+Analytics service has tracked your action:-> RETROFIT
+Retrofit called
+// ------> We rotate the device and recreate the same component for the second time
+CustomGson class invoked
+CustomOkHttp class invoked
+Injected
+Custom retrofit initiate method is invoked!
+serializer INSTANCE -> 223436494
+networkCore INSTANCE -> 131879407
+analyticsService INSTANCE- > 239699630
+Analytics service has tracked your action:-> RETROFIT
+Retrofit called
+// ------> Now we just recreate the component for the third time
+CustomGson class invoked
+CustomOkHttp class invoked
+Injected
+Custom retrofit initiate method is invoked!
+serializer INSTANCE -> 61381082
+networkCore INSTANCE -> 105258507
+analyticsService INSTANCE- > 239699630
+Analytics service has tracked your action:-> RETROFIT
+Retrofit called
+```
 
 ## `Code`
 
