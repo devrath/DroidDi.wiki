@@ -2,14 +2,11 @@
 
 | `Contents` |
 | ---------- |
-| [Observations]() |
-| [Output]() |
-| [Code]() |
+| [Observations](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-Field-Injection#observation) |
+| [Output](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-Field-Injection#output) |
+| [Code](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-Field-Injection#code) |
 
 </div>
-
-
-
 
 ## `Observation`
 
@@ -42,8 +39,8 @@ Computer has started
 
 | `Contents` |
 | ---------- |
-| [Implementation]() |
-| [Activity]() |
+| [Implementation](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-Field-Injection#implementation) |
+| [Activity](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-Field-Injection#activity) |
 
 </div>
 
