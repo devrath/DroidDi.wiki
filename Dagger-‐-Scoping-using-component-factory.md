@@ -17,30 +17,32 @@ CustomGson class invoked
 CustomOkHttp class invoked
 Injected
 Custom retrofit initiate method is invoked!
-serializer INSTANCE -> 223348912
-networkCore INSTANCE -> 98140969
-analyticsService INSTANCE- > 239699630
+serializer INSTANCE -> 101118678
+networkCore INSTANCE -> 108448087
+analyticsService INSTANCE- > 37121092
 Analytics service has tracked your action:-> RETROFIT
+retrofit INSTANCE- > 113312045
 Retrofit called
 // ------> We rotate the device and recreate the same component for the second time
 CustomGson class invoked
 CustomOkHttp class invoked
 Injected
 Custom retrofit initiate method is invoked!
-serializer INSTANCE -> 223436494
-networkCore INSTANCE -> 131879407
-analyticsService INSTANCE- > 239699630
+serializer INSTANCE -> 229050113
+networkCore INSTANCE -> 424358
+analyticsService INSTANCE- > 37121092
 Analytics service has tracked your action:-> RETROFIT
+retrofit INSTANCE- > 137793511
 Retrofit called
 // ------> Now we just recreate the component for the third time
 CustomGson class invoked
 CustomOkHttp class invoked
 Injected
 Custom retrofit initiate method is invoked!
-serializer INSTANCE -> 61381082
-networkCore INSTANCE -> 105258507
-analyticsService INSTANCE- > 239699630
+serializer INSTANCE -> 185633330
+networkCore INSTANCE -> 80888707
 Analytics service has tracked your action:-> RETROFIT
+retrofit INSTANCE- > 141220096
 Retrofit called
 ```
 
@@ -228,6 +230,7 @@ class CustomScopeActivity : AppCompatActivity() {
                     .inject(this@CustomScopeActivity)
                 PrintUtils.printLog("Injected")
                 retrofit.initiateRetrofit()
+                PrintUtils.printLog("retrofit INSTANCE- > ${retrofit.hashCode()}")
                 PrintUtils.printLog("Retrofit called")
             }
         }
