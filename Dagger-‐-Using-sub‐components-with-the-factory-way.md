@@ -21,12 +21,12 @@ Phone is started for the user Superman
 
 | `Contents` |
 | ---------- |
-| [Scopes]() |
-| [Implementations]() |
-| [Modules]() |
-| [Components]() |
-| [Application]() |
-| [Activity]() |
+| [Scopes](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Using-sub%E2%80%90components-with-the-factory-way#scopes) |
+| [Implementations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Using-sub%E2%80%90components-with-the-factory-way#implementations) |
+| [Modules](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Using-sub%E2%80%90components-with-the-factory-way#modules) |
+| [Components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Using-sub%E2%80%90components-with-the-factory-way#components) |
+| [Application](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Using-sub%E2%80%90components-with-the-factory-way#diapplication) |
+| [Activity](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Using-sub%E2%80%90components-with-the-factory-way#activity) |
 
 </div>
 
