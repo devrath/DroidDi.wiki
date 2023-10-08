@@ -81,7 +81,7 @@ interface CarModule {
 ```kotlin
 @Component(modules = [CarModule::class])
 interface CarComponent {
-    fun inject(activity: DaggerMultiBindingElementsIntoSetActivity)
+    fun inject(activity: MyActivity)
     fun provideCars(): Set<@JvmSuppressWildcards Car>
 }
 ```
