@@ -2,13 +2,17 @@
 
 | `Contents` |
 | ---------- |
-| [Observations]() |
-| [Output]() |
-| [Code]() |
+| [Observations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-multi-binding-IntoMap#observations) |
+| [Output](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-multi-binding-IntoMap#output) |
+| [Code](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-multi-binding-IntoMap#code) |
 
 </div>
 
 ## `Observations`
+* It is also similar to functionality of `IntoSet`,`ElementsIntoSet` but difference here is same as a `map` has meaning it has a `key` and a `value`.
+* We can iterate the map and get to know both the `key` and `value`.
+* We need to use `@IntoMap` in the `module`
+* Also its better to add a function in `module` annotated as `@Multibinds` just to handle the empty set scenario.
 
 ## `Output`
 ```
@@ -22,18 +26,69 @@ class com.istudio.di.modules.dagger.demos.multibindings.intomap.implementation.B
 
 | `Contents` |
 | ---------- |
-| [Implementations]() |
-| [Modules]() |
-| [Components]() |
-| [Activity]() |
+| [Implementations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-multi-binding-IntoMap#implementations) |
+| [Modules](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-multi-binding-IntoMap#modules) |
+| [Components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-multi-binding-IntoMap#components) |
+| [Activity](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-multi-binding-IntoMap#activity) |
 
 </div>
 
 ### `Implementations`
+**Pen.kt**
+```kotlin
+interface Pen {
+    fun name() : String
+}
+```
+**Inkpen.kt**
+```kotlin
+class Inkpen @Inject constructor() : Pen {
+    override fun name(): String {
+        return "Inkpen ^-^ Output"
+    }
+}
+```
+**Ballpen.kt**
+```kotlin
+class Ballpen @Inject constructor() : Pen {
+    override fun name(): String {
+        return "Ballpen ^-^ Output"
+    }
+}
+```
 
 ### `Modules`
+**PenModule.kt**
+```kotlin
+@Module
+@DisableInstallInCheck
+interface PenModule {
+
+    @Multibinds
+    fun multibindsStringProviders(): Map<Class<*>, Pen>
+
+    @Binds
+    @IntoMap
+    @ClassKey(Inkpen::class)
+    fun provideInkPen(pen : Inkpen) : Pen
+
+    @Binds
+    @IntoMap
+    @ClassKey(Ballpen::class)
+    fun provideBallPen(pen : Ballpen) : Pen
+
+}
+```
 
 ### `Components`
+**PenComponent.kt**
+```kotlin
+@Component(modules = [PenModule::class])
+interface PenComponent {
+    fun inject(activity: MyActivity)
+    fun providePen(): Map<Class<*>, @JvmSuppressWildcards Pen>
+}
+```
 
 
 ### `Activity`
