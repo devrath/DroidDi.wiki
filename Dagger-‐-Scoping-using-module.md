@@ -18,7 +18,7 @@
 
 | `Contents` |
 | ---------- |
-| [Scopes]() |
+| [Scopes](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping-using-module#scopes) |
 | [Implementations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping-using-module#implementations) |
 | [Modules](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping-using-module#modules) |
 | [Components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping-using-module#components) |
