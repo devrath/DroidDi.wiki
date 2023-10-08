@@ -13,37 +13,31 @@
 ## `Output`
 ```
 // ------> When the activity is loaded for the first time and we create the component
-CustomGson class invoked
-CustomOkHttp class invoked
 Injected
 Custom retrofit initiate method is invoked!
-serializer INSTANCE -> 101118678
-networkCore INSTANCE -> 108448087
-analyticsService INSTANCE- > 37121092
+serializer INSTANCE -> 108448087
+networkCore INSTANCE -> 37121092
+analyticsService INSTANCE- > 113312045
 Analytics service has tracked your action:-> RETROFIT
-retrofit INSTANCE- > 113312045
+retrofit INSTANCE- > 72836706
 Retrofit called
 // ------> We rotate the device and recreate the same component for the second time
-CustomGson class invoked
-CustomOkHttp class invoked
 Injected
 Custom retrofit initiate method is invoked!
-serializer INSTANCE -> 229050113
-networkCore INSTANCE -> 424358
-analyticsService INSTANCE- > 37121092
+serializer INSTANCE -> 135361086
+networkCore INSTANCE -> 170965151
+analyticsService INSTANCE- > 113312045
 Analytics service has tracked your action:-> RETROFIT
-retrofit INSTANCE- > 137793511
+retrofit INSTANCE- > 150552044
 Retrofit called
 // ------> Now we just recreate the component for the third time
-CustomGson class invoked
-CustomOkHttp class invoked
 Injected
 Custom retrofit initiate method is invoked!
-serializer INSTANCE -> 185633330
-networkCore INSTANCE -> 80888707
-analyticsService INSTANCE- > 37121092
+serializer INSTANCE -> 135361086
+networkCore INSTANCE -> 170965151
+analyticsService INSTANCE- > 113312045
 Analytics service has tracked your action:-> RETROFIT
-retrofit INSTANCE- > 141220096
+retrofit INSTANCE- > 150552044
 Retrofit called
 ```
 
@@ -219,16 +213,15 @@ class CustomScopeActivity : AppCompatActivity() {
         binding = ActivityCustomScopeBinding.inflate(layoutInflater)
         setContentView(binding.root)
         setOnClickListeners();
+
+        val component = DaggerNetworkComponent.factory()
+            .create((application as DiApplication).provideApplicationComponent())
+            .inject(this@CustomScopeActivity)
     }
 
     private fun setOnClickListeners() {
-
         binding.apply {
-
             initiateUsingComponentBuilderId.setOnClickListener {
-                val component = DaggerNetworkComponent.factory()
-                    .create((application as DiApplication).provideApplicationComponent())
-                    .inject(this@CustomScopeActivity)
                 PrintUtils.printLog("Injected")
                 retrofit.initiateRetrofit()
                 PrintUtils.printLog("retrofit INSTANCE- > ${retrofit.hashCode()}")
