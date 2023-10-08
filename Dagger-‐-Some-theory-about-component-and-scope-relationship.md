@@ -9,7 +9,7 @@
 </div>
 
 
-### `How Consumer gets object references in Dagger`
+## `How Consumer gets object references in Dagger`
 
 <div align="center">
 
@@ -17,7 +17,7 @@
 
 </div>
 
-### `How Consumer gets object references in Dagger`
+## `How Consumer gets object references in Dagger`
 
 <div align="center">
 
@@ -30,7 +30,7 @@
 * The component finds the object(if exists) and provides it from `@Inject` annotated constructor or from a `@Module`.
 * The `component` could be defined at an `application level`, `activity level`, or `fragment level`.
 
-### `Relationship between components`
+## `Relationship between components`
 
 <div align="center">
 
