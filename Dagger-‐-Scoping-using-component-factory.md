@@ -18,12 +18,12 @@
 
 | `Contents` |
 | ---------- |
-| [Scopes]() |
-| [Implementations]() |
-| [Modules]() |
-| [Components]() |
-| [Application]() |
-| [Activity]() |
+| [Scopes](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping-using-component-factory#scopes) |
+| [Implementations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping-using-component-factory#implementations) |
+| [Modules](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping-using-component-factory#modules) |
+| [Components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping-using-component-factory#components) |
+| [Application](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping-using-component-factory#application) |
+| [Activity](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping-using-component-factory#activity) |
 
 </div>
 
