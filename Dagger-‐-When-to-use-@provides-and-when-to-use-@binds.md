@@ -2,12 +2,13 @@
 
 | `Contents` |
 | -------- |
-| Observations |
-| Implementations |
-| Components | 
-| Example for @Module |
-| Example for @binds |
-| Pictorial representation |
+| [Observations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-When-to-use-@provides-and-when-to-use-@binds#observations) |
+| [Implementations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-When-to-use-@provides-and-when-to-use-@binds#implementations) |
+| [Components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-When-to-use-@provides-and-when-to-use-@binds#components) | 
+| [Example for @Module](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-When-to-use-@provides-and-when-to-use-@binds#example-for-module) |
+| [Example for @binds](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-When-to-use-@provides-and-when-to-use-@binds#example-for-binds) |
+| [Pictorial representation](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-When-to-use-@provides-and-when-to-use-@binds#pictorial-representation) |
+
 </div>
 
 ## `Observations`
