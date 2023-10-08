@@ -11,6 +11,26 @@
 ## `Observations`
 
 ## `Output`
+```
+// -------- Application loaded for the first time and we initiated component building
+Injected
+analyticsService reference ->223348912
+analyticsService1 reference ->223348912
+imageService reference ->98140969
+imageService1 reference ->98140969
+// -------- Application is already loaded and we initiate component building a second time
+Injected
+analyticsService reference ->223348912
+analyticsService1 reference ->223348912
+imageService reference ->19202012
+imageService1 reference ->19202012
+// -------- Application is already loaded but we now rotate the screen and initiate component building a third time
+Injected
+analyticsService reference ->223348912
+analyticsService1 reference ->223348912
+imageService reference ->127919356
+imageService1 reference ->127919356
+```
 
 ## `Code`
 
