@@ -9,8 +9,13 @@
 </div>
 
 ## `Observation`
-
-
+* In `Hilt` there is no component so either we use `Inject` annotation for the implementation or use the `module` to create an object of the class.
+* In our example, we have not used a module since we are able to use `@Inject` on the constructor of the implementation. The hilt takes care of creating the object.
+* Now `@AndroidEntryPoint` forms the starting part of instance creation. If you have used dagger we know that we need to build the component explicitly.
+* In the output you can see when the class got loaded, all the instances `Macintosh`, `Microsoft`, and `Computer` are created.
+* When you click the button observe the address, If you click again it will use the same address since the object uses the same address.
+* Now if you rotate the device, This would result in the destruction and recreation of the activity and results on creating the instances again and if you do not have the address, the address is brand new.
+ 
 
 ## `Output`
 ```
