@@ -23,7 +23,6 @@ Lg ^-^ Output
 
 | `Contents` |
 | ---------- |
-| [Scopes](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-multi-binding-IntoSet#scopes) |
 | [Implementations](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-multi-binding-IntoSet#implementations) |
 | [Modules](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-multi-binding-IntoSet#modules) |
 | [Components](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-multi-binding-IntoSet#components) |
@@ -31,7 +30,6 @@ Lg ^-^ Output
 
 </div>
 
-### `Scopes`
 
 ### `Implementations`
 **Telivision.kt**
