@@ -109,15 +109,15 @@ class DaggerMultiBindingIntoSetActivity : AppCompatActivity() {
                 val comp = DaggerTelivisionComponent.builder().build()
                 comp.inject(this@DaggerMultiBindingIntoSetActivity)
                 // Print the entire set
-                println(telivision)
+                PrintUtils.printLog(telivision.toString())
                 // Iterate the set of objects
                 telivision.forEach { tv ->
                     if(tv is Samsung){
                         // Access Samsung specific functionalities
-                        println(tv.name())
+                        PrintUtils.printLog(tv.name())
                     }else if(tv is Lg){
                         // Access Lg specific functionalities
-                        println(tv.name())
+                        PrintUtils.printLog(tv.name())
                     }
                 }
             }
