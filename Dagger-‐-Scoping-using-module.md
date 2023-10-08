@@ -105,5 +105,54 @@ interface ActivityComponent {
 
 
 ### `Application`
+**DiApplication.kt**
+```kotlin
+@HiltAndroidApp
+class DiApplication : Application() {
+
+    private lateinit var connComp : ConnectionComponent
+
+    override fun onCreate() {
+        super.onCreate()
+        connComp = DaggerConnectionComponent.builder().build()
+    }
+
+    fun provideApplicationComponent(): ApplicationComponent { return appComponent }
+}
+```
 
 ### `Activity`
+```kotlin
+class MyActivity : AppCompatActivity() {
+
+    private lateinit var binding: ActivityCustomScopeBinding
+    
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        binding = ActivityCustomScopeBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        setOnClickListeners();
+    }
+
+    private fun setOnClickListeners() {
+
+        binding.apply {
+            initiateUsingModuleId.setOnClickListener {
+
+                val component =  DaggerActivityComponent.builder()
+                    .applicationComponent((application as DiApplication).provideApplicationComponent())
+                    .imageProcessingServiceModule(ImageProcessingServiceModule())
+                    .build()
+
+                val analyticsService = component.provideAnalytics()
+                val analyticsService1 = component.provideAnalytics()
+                val imageService = component.provideImageProcessingService()
+                val imageService1 = component.provideImageProcessingService()
+
+                PrintUtils.printLog("Injected")
+            }
+        }
+    }
+}
+```
+
