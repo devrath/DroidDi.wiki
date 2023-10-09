@@ -36,7 +36,7 @@
 
 <div align="center">
 
-| `**Android class**` | `**Generated Component**` |  `**Scope**` | `**Created At**` | `**Destroyed At**` |
+| **`Android class`** | **`Generated Component`** |  **`Scope`** | **`Created At`** | **`Destroyed At`** |
 | --------------------| ------------------------- | ------------ | ---------------- | ------------------ |
 | `Application` | `SingletonComponent` | `@Singleton` | `Application#onCreate()` | `Application destroyed` |
 | `Activity` | `ActivityCompoment` | `@ActivityScoped` | `Activity#onCreate()` | `Activity#onDestroyed()` |
