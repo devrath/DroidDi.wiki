@@ -9,6 +9,9 @@
 </div>
 
 ## `Observation`
+* Here using the qualifier we can differentiate between two identical type instances belonging to different objects
+* In the `Activity` you can see that the `cat` is injected and `annotated` with a `qualifier` belonging to `American cat`.
+* This hilt will pick the American Instance belonging to the `Cat` interface.
 
 ## `Output`
 ```
@@ -22,7 +25,7 @@ American Cat Running
 
 | `Contents` |
 | ---------- |
-| [Qualifiers]() |
+| [Qualifiers](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-Using-qualifiers#qualifiers) |
 | [Implementation](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-Using-qualifiers#implementation) |
 | [Modules](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-Using-qualifiers#modules) |
 | [Activity](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-Using-qualifiers#activity) |
