@@ -30,10 +30,48 @@
 
 
 ### `Implementation`
+**City.kt**
+```kotlin
+interface City {
+    fun printInstance(name:String)
+}
+```
+**HassanCity.kt**
+```kotlin
+class HassanCity @Inject constructor() : City {
+    override fun printInstance(name: String) { }
+}
+```
+**BangaloreCity.kt**
+```kotlin
+class BangaloreCity @Inject constructor() : City {
+    override fun printInstance(name: String) { }
+}
+```
 
 
 ### `Modules`
+**HiltCityModule.kt**
+```kotlin
+@InstallIn(SingletonComponent::class)
+@Module
+abstract class HiltCityModule {
 
+    @Multibinds
+    abstract fun multiBindsCityProviders(): Map<Class<*>, City>
+
+    @Binds
+    @IntoMap
+    @ClassKey(HassanCity::class)
+    abstract fun provideHassanCity(impl: HassanCity) : City
+
+    @Binds
+    @IntoMap
+    @ClassKey(BangaloreCity::class)
+    abstract fun provideBangaloreCity(impl: BangaloreCity) : City
+
+}
+```
 
 ### `Activity`
 **MyActivity.kt**
