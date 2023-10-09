@@ -2,9 +2,9 @@
 
 | `Contents` |
 | ---------- |
-| [Observations]() |
-| [Output]() |
-| [Code]() |
+| [Observations](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-multi-binding-IntoSet#observation) |
+| [Output](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-multi-binding-IntoSet#output) |
+| [Code](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-multi-binding-IntoSet#code) |
 
 </div>
 
@@ -22,9 +22,9 @@
 
 | `Contents` |
 | ---------- |
-| [Implementation]() |
-| [Modules]() |
-| [Activity]() |
+| [Implementation](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-multi-binding-IntoSet#implementation) |
+| [Modules](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-multi-binding-IntoSet#modules) |
+| [Activity](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-multi-binding-IntoSet#activity) |
 
 </div>
 
@@ -44,6 +44,7 @@ class MyActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityHiltMultiBindingsSelectionBinding
  
+    @Inject lateinit var countries : Set<@JvmSuppressWildcards Country>
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
