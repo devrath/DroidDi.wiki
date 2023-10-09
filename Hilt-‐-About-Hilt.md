@@ -2,7 +2,7 @@
 
 <div align="center">
 
-| `**Hilt Supports**` |
+| **`Hilt Supports`** |
 | ------------- |
 | `Application` |
 | `Activity` |
@@ -21,7 +21,7 @@
 
 <div align="center">
 
-| `**Hilt Component**` | `**Injected For**` |
+| **`Hilt Component`** | **`Injected For`** |
 | -------------------- | ------------------ |
 | `SingletonComponent` | `Application` |
 | `ViewModelComponent` | `ViewModel` |
