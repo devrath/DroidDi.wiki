@@ -20,6 +20,7 @@
 | [`AndroidEntryPoint`]() |
 
 </div>
+
 ### `Application Class`
 * Application class is mandatory for hilt, Based on the application class the application-wide singleton is created.
 * We use the annotation `@HiltAndroidApp` annotated to the application class.
