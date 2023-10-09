@@ -30,8 +30,8 @@ PLANET:-> com.istudio.di.modules.hilt.demos.multibinding_demo.elements_into_set_
 | `Contents` |
 | ---------- |
 | [Implementation](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-multi-binding-ElementsIntoSet#implementation) |
-| [Modules]() |
-| [Activity]() |
+| [Modules](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-multi-binding-ElementsIntoSet#modules) |
+| [Activity](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-multi-binding-ElementsIntoSet#activity) |
 
 </div>
 
