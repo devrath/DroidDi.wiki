@@ -2,9 +2,9 @@
 
 | `Contents` |
 | ---------- |
-| [Observations]() |
-| [Output]() |
-| [Code]() |
+| [Observations](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-multi-binding-ElementsIntoSet#observation) |
+| [Output](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-multi-binding-ElementsIntoSet#output) |
+| [Code](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-multi-binding-ElementsIntoSet#code) |
 
 </div>
 
@@ -29,7 +29,7 @@ PLANET:-> com.istudio.di.modules.hilt.demos.multibinding_demo.elements_into_set_
 
 | `Contents` |
 | ---------- |
-| [Implementation]() |
+| [Implementation](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-multi-binding-ElementsIntoSet#implementation) |
 | [Modules]() |
 | [Activity]() |
 
@@ -52,7 +52,7 @@ class Earth @Inject constructor() : Planet {
 }
 ```
 **Mars.kt**
-``kotlin``
+```kotlin
 class Mars @Inject constructor() : Planet {
     override fun printInstance(name: String) {
 
@@ -61,6 +61,7 @@ class Mars @Inject constructor() : Planet {
 ```
 
 ### `Modules`
+
 **HiltPlanetModule.kt**
 ```kotlin
 @InstallIn(SingletonComponent::class)
