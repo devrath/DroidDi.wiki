@@ -9,7 +9,11 @@
 </div>
 
 ## `Observation`
-
+* `IntoMap` is used to inject several instances of different types with a single reference 
+* An important thing to observe here is its key-value pairs.
+* `@ClassKey` denotes the key for an Instance and the value would be the Instance.
+* All the instances will have the same same Interface as return type, so we just inject that Interface as a HashMap as shown below 
+* Then we can get the `key,value` by looping like a normal `HashMap`
 
 ## `Output`
 ```
