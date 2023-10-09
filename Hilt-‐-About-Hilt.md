@@ -17,7 +17,7 @@
 | -------------- |
 | [`Application Class`](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-About-Hilt#application-class) |
 | [`AndroidEntryPoint`](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-About-Hilt#androidentrypoint) |
-| [`Dagger compared with hilt`]() |
+| [`Dagger compared with hilt`](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-About-Hilt#dagger-compared-with-hilt) |
 
 </div>
 
