@@ -13,7 +13,16 @@
 
 ## `Output`
 ```
-
+<------------------------------------>
+211308169
+COUNTRY INSTANCE:->211308169
+COUNTRY:-> com.istudio.di.modules.hilt.demos.multibinding_demo.into_set_demo.implementations.America@c984e89
+<------------------------------------>
+<------------------------------------>
+196959886
+COUNTRY INSTANCE:->196959886
+COUNTRY:-> com.istudio.di.modules.hilt.demos.multibinding_demo.into_set_demo.implementations.Russia@bbd5e8e
+<------------------------------------>
 ```
 
 ## `Code`
@@ -30,11 +39,46 @@
 
 
 ### `Implementation`
+**Country.kt**
+```kotlin
+interface Country {
+    fun printInstance(name:String)
+}
+```
+**Russia.kt**
+```kotlin
+class Russia @Inject constructor() : Country {
+    override fun printInstance(name: String) {
 
+    }
+}
+```
+**America.kt**
+```kotlin
+class America @Inject constructor() : Country {
+    override fun printInstance(name: String) {
+
+    }
+}
+```
 
 ### `Modules`
+**HiltCountryModule.kt**
+```kotlin
+@InstallIn(SingletonComponent::class)
+@Module
+interface HiltCountryModule {
 
+    @Binds
+    @IntoSet
+    fun bindAmerica(country : America) : Country
 
+    @Binds
+    @IntoSet
+    fun bindRussia(country : Russia) : Country
+
+}
+```
 
 ### `Activity`
 **MyActivity.kt**
@@ -56,7 +100,13 @@ class MyActivity : AppCompatActivity() {
     private fun setOnClickListeners() {
         binding.apply {
             usingIntoSetId.setOnClickListener {
-                
+                countries.forEach { country ->
+                    PrintUtils.printLog("<------------------------------------>")
+                    PrintUtils.printLog(country.hashCode().toString())
+                    PrintUtils.printLog("COUNTRY INSTANCE:->${country.hashCode()}")
+                    PrintUtils.printLog("COUNTRY:-> $country")
+                    PrintUtils.printLog("<------------------------------------>")
+                }
             }
         }
     }
