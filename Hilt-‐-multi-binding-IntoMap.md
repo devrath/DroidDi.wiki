@@ -2,9 +2,9 @@
 
 | `Contents` |
 | ---------- |
-| [Observations]() |
-| [Output]() |
-| [Code]() |
+| [Observations](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-multi-binding-IntoMap#observation) |
+| [Output](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-multi-binding-IntoMap#output) |
+| [Code](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-multi-binding-IntoMap#code) |
 
 </div>
 
@@ -13,7 +13,16 @@
 
 ## `Output`
 ```
-
+<------------------------------------>
+KEY:->class com.istudio.di.modules.hilt.demos.multibinding_demo.into_map_demo.implementations.HassanCity
+VALUE:->com.istudio.di.modules.hilt.demos.multibinding_demo.into_map_demo.implementations.HassanCity@3cd3875
+56848944
+<------------------------------------>
+<------------------------------------>
+KEY:->class com.istudio.di.modules.hilt.demos.multibinding_demo.into_map_demo.implementations.BangaloreCity
+VALUE:->com.istudio.di.modules.hilt.demos.multibinding_demo.into_map_demo.implementations.BangaloreCity@512e00a
+237385104
+<------------------------------------>
 ```
 
 ## `Code`
@@ -22,9 +31,9 @@
 
 | `Contents` |
 | ---------- |
-| [Implementation]() |
-| [Modules]() |
-| [Activity]() |
+| [Implementation](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-multi-binding-IntoMap#implementation) |
+| [Modules](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-multi-binding-IntoMap#modules) |
+| [Activity](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-multi-binding-IntoMap#activity) |
 
 </div>
 
