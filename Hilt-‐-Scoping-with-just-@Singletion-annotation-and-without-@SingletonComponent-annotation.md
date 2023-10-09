@@ -13,7 +13,6 @@ Reference address:-> 72836706
 // Click on the Button to call the injected reference in activity for the second time
 Reference address:-> 72836706
 // When you rotate the screen 
-ImageProcessingService class is built
 // Click on the Button to call the injected reference in activity for the third time
 Reference address:-> 72836706
 ```
