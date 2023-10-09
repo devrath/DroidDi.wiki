@@ -1,5 +1,6 @@
 ## `Observation`
-
+* Observe this is `Activity scoped` so when activity is destroyed and recreated the Instance is also destroyed and recreated.
+* Once created unless activity is destroyed, The address of instance remains same.
 
 ## `Output`
 ```
