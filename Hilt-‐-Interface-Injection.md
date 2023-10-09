@@ -9,7 +9,8 @@
 </div>
 
 ## `Observation`
-
+* If you observe the `Religion` class type has the object of `Buddhism` Religion instantiated by the hilt.
+* Now when you inject the `Religion` into the activity, You get the `Buddhism` reference.
 
 ## `Output`
 ```
