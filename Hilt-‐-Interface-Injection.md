@@ -25,7 +25,7 @@ BuddhismReligion -> Printed
 | `Contents` |
 | ---------- |
 | [Implementation](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-Interface-Injection#implementation) |
-| Modules |
+| [Modules](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-Interface-Injection#modules) |
 | [Activity](https://github.com/devrath/DroidDi/wiki/Hilt-%E2%80%90-Interface-Injection#activity) |
 
 </div>
