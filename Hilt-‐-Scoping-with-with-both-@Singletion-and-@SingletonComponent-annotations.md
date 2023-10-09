@@ -1,4 +1,7 @@
 ## `Observation`
+* Here when both annotation is used you can observe that when the class is loaded and the Instance is injected the instance class is instantiated.
+* And the address remains even after multiple clicks.
+* When you rotate the device the Instance class is `not` `re-instantiated` and so the address still remains constant.
 
 
 ## `Output`
