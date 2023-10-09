@@ -31,3 +31,11 @@
 | `Service` | `ServiceComponent` | `@ServiceScoped` | `Service#onCreate()` | `Service#onDestroy()` | `Service` |
 
 </div>
+
+## `Component Hierarchy`
+![hilt-hierarchy](https://github.com/devrath/DroidDi/assets/1456191/583ef6a0-9a20-4500-a264-f56168cd93d2)
+
+
+
+
+
