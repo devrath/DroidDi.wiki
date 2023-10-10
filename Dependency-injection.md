@@ -4,10 +4,10 @@
 
 | `Contents` |
 | ---------- |
-| [Dependency injection compared with the traditional way of retrieving the dependencies](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping-using-component-factory#observations) |
-| [What is Constructor injection](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping-using-component-factory#output) |
-| [What is Field injection](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping-using-component-factory#code) |
-| [Dependency Injection: with SOLID principles](https://github.com/devrath/DroidDi/wiki/Dagger-%E2%80%90-Scoping-using-component-factory#code) |
+| [Dependency injection compared with the traditional way of retrieving the dependencies](https://github.com/devrath/DroidDi/wiki/Dependency-injection#dependency-injection-compared-with-the-traditional-way-of-retrieving-the-dependencies) |
+| [What is Constructor injection](https://github.com/devrath/DroidDi/wiki/Dependency-injection#what-is-constructor-injection) |
+| [What is Field injection](https://github.com/devrath/DroidDi/wiki/Dependency-injection#what-is-field-injection) |
+| [Dependency Injection: with SOLID principles](https://github.com/devrath/DroidDi/wiki/Dependency-injection#dependency-injection-with-solid-principles) |
 
 </div>
 
