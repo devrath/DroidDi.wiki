@@ -33,7 +33,7 @@
 
 ### `Dagger compared with hilt`
 * `Hilt` is built on top of `Dagger`.
-* `Hilt simplifies dagger-related infrastructure for Android applications.
+* `Hilt` simplifies dagger-related infrastructure for Android applications.
 * Because Android OS instantiates many of its own framework classes, using a `dagger` in an Android app requires you to write a substantial amount of boilerplate code.
 * `Hilt` reduces the substantial amount of boilerplate code by automatically generating the components annotations and qualifiers
 * `Hilt` provides scope annotations `out-of-the-box`.
