@@ -1,4 +1,4 @@
-## `How to declare in module`
+## `How to configure`
 ```kotlin
 startKoin {
     // use Android logger - Level.INFO by default
