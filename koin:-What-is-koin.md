@@ -5,3 +5,16 @@
 * It uses a service locator design pattern.
 * It is built for kotlin.
 * It is written in kotlin fully.
+
+## `How koin operates under the hood`
+#### `Modules`
+* Dependencies are defined in `modules` by grouping related instances.
+* Modules are created using the `module` function.
+#### `Dependencies`
+* The dependencies are created in 3 ways - This refers to the desired lifecycle behavior.
+  * Single
+  * Factory
+  * Scoped
+* `Single` ---> This creates a single instance of the desired dependency that is reused through the application lifecycle
+
+
