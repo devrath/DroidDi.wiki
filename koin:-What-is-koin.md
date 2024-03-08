@@ -15,6 +15,11 @@
   * Single
   * Factory
   * Scoped
-* `Single` ---> This creates a single instance of the desired dependency that is reused through the application lifecycle
-
+* `Single` ----> This creates a single instance of the desired dependency that is reused through the application lifecycle.
+* `Factory` ---> This creates a new instance of the object every time we request it.
+* `Scoped` ----> This creates a specific instance under a `specific scope`, It can be per activity, fragment, etc.
+#### `Injection`
+* Dependencies are injected into the class using `by inject()` delegate that allows us to access the dependencies without instantiating them.
+#### `KoinContainer`
+* Koin container holds all the modules in a `container` and provides the required dependencies as needed.
 
